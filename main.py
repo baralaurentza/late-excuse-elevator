@@ -29,9 +29,12 @@ LINE = (
 )
 
 
-# Revision: "left on time" kept over "was early" so
-# the closing "also on time" echoes it exactly; the
-# echo is the mechanism, not decoration.
+# Revision tonight: read the line aloud once more
+# after rejection; it still sounds like something
+# a person could say deadpan in a standup meeting,
+# which keeps it inside the brief. "Left on time"
+# stays over "was early" so the closing "also on
+# time" echoes it exactly; the echo is the joke.
 def main():
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
